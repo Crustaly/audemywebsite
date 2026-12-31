@@ -37,6 +37,7 @@ import SponsorsCarousel from './SponsorsCarousel/SponsorsCarousel.vue';
           ]"
         >
           <img
+            loading="lazy"
             :src="sponsor.src"
             :alt="sponsor.alt"
             :class="[
