@@ -65,11 +65,6 @@ onBeforeUnmount(() => {
         class="flex-none"
         :style="{ width: `${100 / sponsorsData.sponsors.length}%` }"
       >
-        <!-- NOTES: 
-          1. Manually add prefix to image path:
-            - Since <SponsorsCarousel/> is nested in a subdirectory
-          2. Use flex wrapper and object-contain to align logos horizontally
-        -->
         <component
           :is="sponsor.href ? 'a' : 'div'"
           :href="sponsor.href"
@@ -89,7 +84,8 @@ onBeforeUnmount(() => {
           ]"
         >
           <img
-            :src="'../' + sponsor.src"
+            loading="lazy"
+            :src="sponsor.src"
             :alt="sponsor.alt"
             :class="[
               'h-auto mx-auto object-contain max-h-24',
