@@ -53,6 +53,7 @@ const cardClasses = [
             tabindex="-1"
           >
             <img
+              loading="lazy"
               :src="path + image"
               class="w-full h-[150px] object-cover rounded-2xl border-[1px] border-[#E5E5E5] hover:opacity-80 transition-opacity duration-200 cursor-pointer"
               aria-hidden="true"
